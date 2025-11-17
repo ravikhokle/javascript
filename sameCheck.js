@@ -1,1 +1,0 @@
-// check string is same with reverse
